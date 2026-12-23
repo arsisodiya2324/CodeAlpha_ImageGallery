@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumina Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <h1>Image Gallery<span>.</span></h1>
+    <p>A curated collection of moments</p>
+    <nav class="tabs" id="tabs" aria-label="Categories"></nav>
+  </header>
+
+  <main class="masonry" id="grid"></main>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div class="lb-top">
+      <span id="count"></span>
+      <div>
+        <button id="play">▶ Slideshow</button>
+        <button id="full" aria-label="Fullscreen">⛶</button>
+        <button id="close" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <button class="nav prev" id="prev" aria-label="Previous image">‹</button>
+    <figure>
+      <img id="img" alt="">
+      <figcaption id="cap"></figcaption>
+    </figure>
+    <button class="nav next" id="next" aria-label="Next image">›</button>
+    <div class="strip" id="strip"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
